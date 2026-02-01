@@ -1,0 +1,10 @@
+pyshark
+scikit-learn
+pandas
+numpy
+chromadb
+requests
+streamlit
+joblib
+onnxruntime
+python run_all.py
